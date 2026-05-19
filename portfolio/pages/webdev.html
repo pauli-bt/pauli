@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Web Development — PAULI_B</title>
+  <link rel="stylesheet" href="../css/main.css"/>
+</head>
+<body class="theme-webdev">
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav class="nav scrolled" id="nav">
+  <a href="../index.html" class="nav-brand">
+    <div class="logo-mark"><img src="../assets/logo.jpg" alt="Pauli_B"/></div>
+    <span class="nav-logo">PAULI<span>_B</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="graphics.html">Graphics</a></li>
+    <li><a href="webdev.html" class="active">Web Dev</a></li>
+    <li><a href="film.html">Film</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileClose">&#x2715;</button>
+  <a href="../index.html">Home</a><a href="graphics.html">Graphics</a><a href="webdev.html">Web Dev</a><a href="film.html">Film</a>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-bg w-hero-bg"></div>
+  <div class="page-hero-content">
+    <p class="page-label" style="font-family:var(--mono)">discipline_02.exe</p>
+    <h1 class="page-title" style="font-family:var(--mono);font-size:clamp(2.8rem,6vw,6rem);line-height:1.05">Web<br/><em style="font-style:normal">Development</em></h1>
+    <p class="page-sub" style="font-family:var(--mono);font-size:.8rem">// From pixel-perfect interfaces to full-stack architectures. Code that's clean, performant, and built to last.</p>
+  </div>
+</section>
+
+<!-- Terminal -->
+<section style="padding:4rem;background:var(--bg2);border-top:1px solid var(--AB);border-bottom:1px solid var(--AB)">
+  <div class="terminal-win">
+    <div class="terminal-bar">
+      <div class="t-dot" style="background:#ff5f57"></div>
+      <div class="t-dot" style="background:#febc2e"></div>
+      <div class="t-dot" style="background:#28c840"></div>
+      <span style="margin-left:.75rem;font-size:.68rem;color:rgba(180,255,180,.3)">pauli_b &mdash; bash &mdash; 80x24</span>
+    </div>
+    <div class="terminal-body" id="termBody">
+      <div class="t-prompt">whoami</div>
+      <div class="t-out">pauli_b &mdash; full-stack developer &amp; UI craftsman</div>
+      <div class="t-prompt">cat skills.txt</div>
+      <div class="t-out">React &bull; Next.js &bull; Vue &bull; TypeScript &bull; Node.js &bull; Python &bull; PostgreSQL &bull; Docker &bull; AWS</div>
+      <div class="t-prompt">git log --oneline -3</div>
+      <div class="t-out t-comment">a3f92b1 feat: shipped pixel-perfect landing page</div>
+      <div class="t-out t-comment">7c81d4e fix: optimized db queries 10x faster</div>
+      <div class="t-out t-comment">2e09f3a init: new client project kickoff</div>
+      <div class="t-prompt">_<span class="blink">&#x258c;</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Tech Stack -->
+<section style="padding:5rem 4rem">
+  <p class="section-label">Arsenal</p>
+  <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem);margin-bottom:2rem">Tech <em>Stack</em></h2>
+  <div class="tech-cloud">
+    <span class="tech-tag">React</span><span class="tech-tag">Next.js</span><span class="tech-tag">Vue.js</span><span class="tech-tag">TypeScript</span><span class="tech-tag">Tailwind CSS</span><span class="tech-tag">Node.js</span><span class="tech-tag">Express</span><span class="tech-tag">Python / Django</span><span class="tech-tag">PostgreSQL</span><span class="tech-tag">MongoDB</span><span class="tech-tag">GraphQL</span><span class="tech-tag">Docker</span><span class="tech-tag">AWS</span><span class="tech-tag">Vercel</span><span class="tech-tag">Git / CI&amp;CD</span><span class="tech-tag">Three.js</span><span class="tech-tag">GSAP</span><span class="tech-tag">Figma &rarr; Code</span>
+  </div>
+</section>
+
+<!-- Video Demos -->
+<section class="video-section" style="background:var(--bg2);border-top:1px solid var(--AB);border-bottom:1px solid var(--AB)">
+  <div style="margin-bottom:2.5rem">
+    <p class="section-label">Live Demos</p>
+    <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem)">Project <em>Showcases</em></h2>
+  </div>
+  <div class="video-grid" id="webdevVideoGrid">
+    <div class="video-card"><div class="video-thumb"><div style="text-align:center;color:var(--dim);padding:2rem;font-family:var(--mono)"><p style="font-size:.72rem;opacity:.5">// upload_demo_video(category="webdev")</p></div></div><div class="video-info"><h4>Your Web Project</h4><p style="font-family:var(--mono);font-size:.72rem">Upload a screen recording via Admin</p></div></div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section style="padding:5rem 4rem">
+  <p class="section-label">Portfolio</p>
+  <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem);margin-bottom:.5rem">Selected <em>Projects</em></h2>
+  <p style="font-size:.72rem;color:var(--dim);margin-bottom:2rem;font-family:var(--mono)">// upload screenshots via Admin to populate this section</p>
+  <div class="project-grid" id="webdevProjects">
+    <div class="project-card" data-num="01"><div class="proj-url">// project_01</div><h3 class="proj-name">Your Next Project</h3><p class="proj-desc">Upload screenshots tagged with your tech stack and they'll appear here automatically organised.</p><div class="proj-tags"><span class="proj-tag">React</span><span class="proj-tag">Node.js</span><span class="proj-tag">PostgreSQL</span></div><div class="proj-screen"><div class="proj-screen-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><p>upload screenshot in Admin</p></div></div></div>
+    <div class="project-card" data-num="02"><div class="proj-url">// project_02</div><h3 class="proj-name">Another Project</h3><p class="proj-desc">Add tags like "ecommerce", "dashboard", "mobile" to describe your work when uploading.</p><div class="proj-tags"><span class="proj-tag">Vue.js</span><span class="proj-tag">Python</span><span class="proj-tag">Docker</span></div><div class="proj-screen"><div class="proj-screen-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><p>upload screenshot in Admin</p></div></div></div>
+  </div>
+</section>
+
+<!-- Video Modal -->
+<div class="video-modal" id="videoModal">
+  <div class="video-modal-inner">
+    <button class="modal-close">&#x2715;</button>
+    <video id="modalVideo" controls></video>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div><div class="footer-brand"><div class="logo-mark"><img src="../assets/logo.jpg" alt="Pauli_B"/></div><div class="footer-logo">PAULI<span>_B</span></div></div></div>
+      <div class="footer-links"><a href="graphics.html">Graphics</a><a href="webdev.html">Web Dev</a><a href="film.html">Film</a></div>
+    </div>
+    <div class="footer-bottom"><p class="footer-copy">&copy; 2025 Pauli_B. All rights reserved.</p><p class="footer-made">// built with intention</p></div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script src="../js/gallery-loader.js"></script>
+<script>
+  document.querySelector('.modal-close').addEventListener('click',()=>{document.getElementById('videoModal').classList.remove('open');document.getElementById('modalVideo').pause()});
+  document.getElementById('videoModal').addEventListener('click',e=>{if(e.target===document.getElementById('videoModal')){document.getElementById('videoModal').classList.remove('open');document.getElementById('modalVideo').pause()}});
+  document.addEventListener('DOMContentLoaded',()=>{if(typeof loadCategoryFiles==='function')loadCategoryFiles('webdev','webdevProjects',null,'webdevVideoGrid')});
+</script>
+</body></html>

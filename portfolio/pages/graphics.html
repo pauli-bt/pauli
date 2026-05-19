@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Graphics Design — PAULI_B</title>
+  <link rel="stylesheet" href="../css/main.css"/>
+  <style>
+    .g-decor-ring{position:absolute;right:-120px;top:40%;transform:translateY(-50%);width:560px;height:560px;border-radius:50%;border:1px solid rgba(201,79,42,.2);animation:gspin 35s linear infinite;z-index:1}
+    .g-decor-ring2{position:absolute;right:0px;top:40%;transform:translateY(-50%);width:360px;height:360px;border-radius:50%;border:1px dashed rgba(201,79,42,.12);animation:gspin 25s linear infinite reverse;z-index:1}
+    @keyframes gspin{to{transform:translateY(-50%) rotate(360deg)}}
+    .g-hero-logo{position:absolute;right:160px;top:50%;transform:translateY(-50%);width:200px;height:200px;border-radius:50%;overflow:hidden;border:2px solid rgba(201,79,42,.4);box-shadow:0 0 80px rgba(201,79,42,.2);z-index:2}
+    .g-hero-logo img{width:100%;height:100%;object-fit:cover}
+  </style>
+</head>
+<body class="theme-graphics">
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<nav class="nav scrolled" id="nav">
+  <a href="../index.html" class="nav-brand">
+    <div class="logo-mark"><img src="../assets/logo.jpg" alt="Pauli_B"/></div>
+    <span class="nav-logo">PAULI<span>_B</span></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="graphics.html" class="active">Graphics</a></li>
+    <li><a href="webdev.html">Web Dev</a></li>
+    <li><a href="film.html">Film</a></li>
+  </ul>
+  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileClose">&#x2715;</button>
+  <a href="../index.html">Home</a><a href="graphics.html">Graphics</a><a href="webdev.html">Web Dev</a><a href="film.html">Film</a>
+</div>
+
+<section class="page-hero">
+  <div class="page-hero-bg g-hero-bg"></div>
+  <div class="g-decor-ring"></div>
+  <div class="g-decor-ring2"></div>
+  <div class="g-hero-logo"><img src="../assets/logo.jpg" alt="Pauli_B"/></div>
+  <div class="page-hero-content">
+    <p class="page-label">Discipline One &mdash; Ink &amp; Vision</p>
+    <h1 class="page-title">Graphics<br/><em>Design</em></h1>
+    <p class="page-sub">Visual identities that speak before words. Every mark is intentional. Every composition tells a story rooted in artistic purpose.</p>
+  </div>
+</section>
+
+<!-- Scrollable showcase strip -->
+<div class="g-strip" id="graphicsStrip">
+  <div class="g-strip-item"><div class="g-strip-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Upload via Admin</span></div></div>
+  <div class="g-strip-item"><div class="g-strip-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Upload via Admin</span></div></div>
+  <div class="g-strip-item"><div class="g-strip-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Upload via Admin</span></div></div>
+  <div class="g-strip-item"><div class="g-strip-ph"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span>Upload via Admin</span></div></div>
+</div>
+
+<!-- Gallery -->
+<section class="gallery-section">
+  <div class="gallery-top">
+    <div><p class="section-label">Portfolio</p><h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem)">Selected <em>Works</em></h2></div>
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="branding">Branding</button>
+      <button class="filter-btn" data-filter="print">Print</button>
+      <button class="filter-btn" data-filter="digital">Digital</button>
+      <button class="filter-btn" data-filter="illustration">Illustration</button>
+    </div>
+  </div>
+  <div class="gallery-grid" id="graphicsGallery">
+    <div class="gallery-empty">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width=".8" width="60" height="60"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+      <h4>No Graphics Yet</h4>
+      <p>Upload images via the the Admin Panel under the Graphics category.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section style="padding:5rem 4rem;background:var(--bg2);border-top:1px solid var(--AB)">
+  <p class="section-label">Toolkit</p>
+  <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem);margin-bottom:2rem">Skills &amp; <em>Software</em></h2>
+  <div class="skills-cloud">
+    <span class="skill-tag reveal">Adobe Photoshop</span><span class="skill-tag reveal">Adobe Illustrator</span><span class="skill-tag reveal">Adobe InDesign</span><span class="skill-tag reveal">Figma</span><span class="skill-tag reveal">After Effects</span><span class="skill-tag reveal">Brand Identity</span><span class="skill-tag reveal">Typography</span><span class="skill-tag reveal">Print Design</span><span class="skill-tag reveal">UI / UX Design</span><span class="skill-tag reveal">Digital Illustration</span><span class="skill-tag reveal">Motion Graphics</span><span class="skill-tag reveal">Packaging Design</span>
+  </div>
+</section>
+
+<!-- Process -->
+<section class="process-section">
+  <p class="section-label">Methodology</p>
+  <h2 class="section-title" style="font-size:clamp(2rem,4vw,3.5rem)">The Creative <em>Process</em></h2>
+  <div class="process-grid">
+    <div class="process-item reveal"><div class="process-num">01</div><h3 class="process-title">Discovery</h3><p class="process-desc">Deep dive into your brand, audience, and vision. Understanding the context before touching a canvas.</p></div>
+    <div class="process-item reveal"><div class="process-num">02</div><h3 class="process-title">Concept</h3><p class="process-desc">Visual exploration through mood boards, sketches, and directional frameworks.</p></div>
+    <div class="process-item reveal"><div class="process-num">03</div><h3 class="process-title">Refine</h3><p class="process-desc">Iterative perfection through collaborative feedback. Every detail sharpened.</p></div>
+    <div class="process-item reveal"><div class="process-num">04</div><h3 class="process-title">Deliver</h3><p class="process-desc">Final assets packaged and documented. Ready for every medium and context.</p></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div><div class="footer-brand"><div class="logo-mark"><img src="../assets/logo.jpg" alt="Pauli_B"/></div><div class="footer-logo">PAULI<span>_B</span></div></div><p class="footer-tagline">Crafting <em>extraordinary experiences</em></p></div>
+      <div class="footer-links"><a href="graphics.html">Graphics</a><a href="webdev.html">Web Dev</a><a href="film.html">Film</a></div>
+    </div>
+    <div class="footer-bottom"><p class="footer-copy">&copy; 2025 Pauli_B. All rights reserved.</p></div>
+  </div>
+</footer>
+<script src="../js/main.js"></script>
+<script src="../js/gallery-loader.js"></script>
+<script>document.addEventListener('DOMContentLoaded',()=>{if(typeof loadCategoryFiles==='function')loadCategoryFiles('graphics','graphicsGallery','graphicsStrip')});</script>
+</body></html>
